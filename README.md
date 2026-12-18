@@ -1,4 +1,9 @@
 # MDWS-JSON-to-Turtle
+
+## ⚠️ This repository is archived.
+
+It is no longer maintained.
+
 Very early version of a NodeJS script to convert the output of [MDWS-to-JSON](https://github.com/hetutrechtsarchief/MDWS-to-JSON) to a RDF Turtle file.
 
 ## Prerequisites
